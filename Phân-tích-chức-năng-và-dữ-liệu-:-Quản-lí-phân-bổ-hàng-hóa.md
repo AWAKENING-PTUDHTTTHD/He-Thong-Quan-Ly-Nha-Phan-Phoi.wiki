@@ -16,6 +16,7 @@
   * Nhân viên gửi xuống cho NV quản lý chức vụ phân bổ và giao hàng tiến hành xử lý.
 
   4.2 Dòng thay thế
+
 **Quản lý hóa đơn**
 1. Tên Use Case: Quản lý hóa đơn
 2. Mã số: UCCN-PBHH-2
@@ -27,6 +28,7 @@
    * Nhân viên lưu hóa đơn và tiến hành nhập chi tiết hóa đơn.
 
    4.2 Dòng thay thế
+
 **Quản lý chi tiết hóa đơn**
 1. Tên Use Case: Quản lý chi tiết hóa đơn
 2. Mã số: UCCN-PBHH-3
@@ -38,6 +40,7 @@
    * Nhân viên in hóa đơn ra và gửi kèm khi giao hàng cho nhà phân phối.
 
    4.2 Dòng thay thế
+
 **Quản lý lịch phân bổ**
 1. Tên Use Case: Quản lý lịch phân bổ
 2. Mã số: UCCN-PBHH-4
@@ -51,6 +54,7 @@
    * Nhân viên chọn chức năng gửi cho NV thủ kho.
 
    4.2 Dòng thay thế
+
 **Quản lý thanh toán**
 1. Tên Use Case: Quản lý thanh toán
 2. Mã số: UCCN-PBHH-5
@@ -63,6 +67,7 @@
 
    4.2 Dòng thay thế
    * Trường hợp, nếu nhà phân phối ghi nợ và vượt quá ngày giới hạn thanh toán, nhân viên sẽ gửi email nhắc nhở. 
+
 **Quản lý hàng hóa**
 1. Tên Use Case: Quản lý hàng hóa
 2. Mã số: UCCN-PBHH-6
@@ -75,6 +80,7 @@
 
    4.2 Dòng thay thế
    * Trường hợp, nếu nhân viên nhập sai có thể chọn chức năng sửa thông tin hàng hóa, nếu hàng hóa đã quá hạn sử dụng nhân viên có thể chọn tình trạng “Không hiển thị” hàng hóa đó.
+
 **Quản lý loại hàng hóa**
 1. Tên Use Case: Quản lý loại hàng hóa
 2. Mã số: UCCN-PBHH-7
