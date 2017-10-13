@@ -17,3 +17,4 @@
   * [Quản Lí Báo Cáo Kinh Doanh](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Phân-tích-chức-năng-và-dữ-liệu-:-Quản-lí-báo-cáo-kinh-doanh)
   * [Quản Lí Thống Kê](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Phân-tích-chức-năng-và-dữ-liệu-:-Quản-lí-thống-kê)
 ### REVIEW HỆ THỐNG
+* Phân tích hệ thống: Peer review
