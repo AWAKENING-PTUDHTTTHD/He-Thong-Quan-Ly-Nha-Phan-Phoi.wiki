@@ -9,6 +9,7 @@
 2. Mã số: UCCN-MNPP-1
 3. Tham chiếu: [UCNV-MNPP-1] [HTHUCNV-MNPP-1]
 4. Mô tả: UC bắt đầu khi nhân viên muốn xem, thêm, sửa, ẩn thông tin hợp đồng và đã đăng nhập vào hệ thống bằng tài khoản và mật khẩu.
+
    4.1 Dòng cơ bản
    * Tìm kiếm hợp đồng.
    *
@@ -33,6 +34,7 @@
 2. Mã số: UCCN-MNPP-2
 3. Tham chiếu: [UCNV-MNPP-1] [HTHUCNV-MNPP-1]
 4. Mô tả: UC bắt đầu khi nhân viên muốn xem, thêm, sửa, ẩn thông tin nhà phân phối và đã đăng nhập vào hệ thống bằng tài khoản và mật khẩu.
+
    4.1 Dòng cơ bản
    * Tìm kiếm nhà phân phối.
    *
@@ -45,6 +47,7 @@
        * Lưu những thông tin đã nhập, thêm, kết thúc.
        * Kết thúc xóa NPP.
        * Lưu những thay đổi, kết thúc.
+
    4.2 Dòng thay thế
    * Trường hợp ở 2.2 không cần thực hiện bước 1.
    * Trường hợp ở 1, nếu tìm kiếm không thấy thì lặp lại đến khi nào có kết quả thì đến bước tiếp theo.
@@ -55,6 +58,7 @@
 2. Mã số: UCCN-MNPP-3
 3. Tham chiếu: [UCNV-MNPP-1] [HTHUCNV-MNPP-1]
 4. Mô tả: UC bắt đầu khi NPP muốn xem thông tin hợp đồng và đã đăng nhập vào hệ thống bằng tài khoản và mật khẩu.
+
    4.1 Dòng cơ bản
    * Tìm kiếm hợp đồng.
    * Xem thông tin hợp đồng
