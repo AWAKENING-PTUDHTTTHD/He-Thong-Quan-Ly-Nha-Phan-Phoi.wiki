@@ -3,6 +3,8 @@
 ## PHÂN TÍCH CHỨC NĂNG
 ![quan-ly-npp](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/blob/master/Phan-Tich/Hinh-Anh/Phan-Tich-He-Thong/Phan-Tich-Chuc-Nang/UC_QuanLy-NPP.jpg?raw=true)
 ### Mô tả
+**Quản lý thông tin hợp đồng**
+
 1. Tên Use Case: Quản lý thông tin hợp đồng
 2. Mã số: UCCN-MNPP-1
 3. Tham chiếu: [UCNV-MNPP-1] [HTHUCNV-MNPP-1]
@@ -25,6 +27,8 @@
       * Trường hợp ở 2.2 không cần thực hiện bước 1.
       * Trường hợp ở 1, nếu tìm kiếm không thấy thì lặp lại đến khi nào có kết quả thì đến bước tiếp theo.
 
+**Quản lý thông tin về nhà phân phối**
+
 1. Tên Use Case: Quản lý thông tin về nhà phân phối
 2. Mã số: UCCN-MNPP-2
 3. Tham chiếu: [UCNV-MNPP-1] [HTHUCNV-MNPP-1]
@@ -44,6 +48,8 @@
    4.2 Dòng thay thế
    * Trường hợp ở 2.2 không cần thực hiện bước 1.
    * Trường hợp ở 1, nếu tìm kiếm không thấy thì lặp lại đến khi nào có kết quả thì đến bước tiếp theo.
+
+**Xem thông tin hợp đồng**
 
 1. Tên Use Case: Xem thông tin hợp đồng
 2. Mã số: UCCN-MNPP-3
@@ -135,7 +141,5 @@ LoaiNhanVien: Có liên quan đến bảng LoaiNhanVien, một nhân viên thì 
    * NgayKi: Ngày bắt đầu chính thức kí hợp đồng hợp tác, tính theo ngày giờ hệ thống.
 6. Phương thức: Không có
 7. Quan hệ: Không có
-
-
 
 
