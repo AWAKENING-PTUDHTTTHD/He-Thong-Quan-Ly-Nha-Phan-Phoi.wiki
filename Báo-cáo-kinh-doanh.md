@@ -1,7 +1,7 @@
 ## USE CASE NGHIỆP VỤ
 ![UCNV](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/blob/master/Phan-Tich/Hinh-Anh/Phan-Tich-Nghiep-Vu/UCNV.jpg?raw=true)
 ## MÔ TẢ
-### **NGHIỆP VỤ QUẢN LÝ BÁO CÁO KINH DOANH**
+### NGHIỆP VỤ QUẢN LÝ BÁO CÁO KINH DOANH
 1. Tên Use Case: Báo cáo hoạt động kinh doanh
 2. Mã số: UCNV-BC-1
 3. Tham chiếu [1]: Báo cáo hoạt động kinh doanh
@@ -23,12 +23,12 @@
 
   4.2 Dòng thay thế:
 
-### **HIỆN THỰC HÓA USE CASE NGHIỆP VỤ**
+### HIỆN THỰC HÓA USE CASE NGHIỆP VỤ
 1. Use case: Báo cáo hoạt động kinh doanh
 2. Mã số: [HTHUCNV-BC-1]
 3. Tham chiếu: [UCNV-BC-1]
 4. Mô tả: ![bao-cao-phan-bo](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/blob/master/Phan-Tich/Hinh-Anh/Phan-Tich-Nghiep-Vu/bao-cao-kinh-doanh.jpg?raw=true)
-### **ĐẶC TẢ YÊU CẦU**
+### ĐẶC TẢ YÊU CẦU
 1. Mã số: R3
 2. Tham chiếu: [UCNV-PBHH-1], [HTHUCNV-PBHH-1]
 3. Mô tả:
