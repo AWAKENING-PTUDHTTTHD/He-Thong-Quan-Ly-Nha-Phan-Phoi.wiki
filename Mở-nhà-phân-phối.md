@@ -6,6 +6,7 @@
 2. Mã số: UCNV-MNPP-1
 3. Tham chiếu [1]: Kí hợp đồng
 4. Mô tả: UC bắt đầu có nhà phân phối ký hợp đồng.
+
 4.1. Dòng cơ bản:
 * Nhân viên và đối tác liên lạc đưa ra thời gian, địa điểm thảo luận tìm cơ hội hợp tác.
 * Sau khi đối tác đồng ý, nhân viên lập hợp đồng làm nhà phân phối của công ty.
