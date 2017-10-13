@@ -69,7 +69,7 @@
 ## PHÂN TÍCH DỮ LIỆU
 ![class-quan-li-npp](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/blob/master/Phan-Tich/Hinh-Anh/Phan-Tich-He-Thong/Phan-Tich-Du-Lieu/class_quanlynpp.jpg?raw=true)
 ### Mô tả chi tiết các lớp
-*** NhanVien**
+**NhanVien**
 1. Tên class: NhanVien
 2. Mã số: CLS_NV
 3. Tham chiếu: 
@@ -105,7 +105,7 @@
 7. Quan hệ:
    * LoaiNhanVien: Có liên quan đến bảng LoaiNhanVien, một nhân viên thì thuộc một loại, nhưng một loại có thể có nhiều NV.
 
-*** LoaiNhanVien**
+**LoaiNhanVien**
 1. Tên class: LoaiNhanVien
 2. Mã số: CLS_LNV
 3. Tham chiếu: 
@@ -116,7 +116,7 @@
 6. Phương thức: Không có
 7. Quan hệ: Không có
 
-*** NhaPhanPhoi**
+**NhaPhanPhoi**
 1. Tên class: NhaPhanPhoi
 2. Mã số: CLS_NPP
 3. Tham chiếu: [UCCN-MNPP-2]
@@ -138,7 +138,7 @@
 7. Quan hệ: 
    * VungMien: Có liên quan đến bảng VungMien, một nhà phân phối thì chỉ thuộc một vùng miền, nhưng vùng miền thì có thể có nhiều NPP.
 
-*** HopDong**
+**HopDong**
 1. Tên class: HopDong
 2. Mã số: CLS_HD
 3. Tham chiếu: [UCCN-MNPP-1]
