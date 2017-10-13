@@ -6,6 +6,7 @@
 2. Mã số: UCNV-BC-2
 3. Tham chiếu [1]: Báo cáo hoạt động phân bổ 
 4. Mô tả: UC báo cáo hoạt động phân bổ
+
    4.1 Dòng cơ bản:
    * Nhân viên tiến hành thu thập các thông tin từ excel, giấy tờ…
    * Nhân viên in báo cáo ra 
