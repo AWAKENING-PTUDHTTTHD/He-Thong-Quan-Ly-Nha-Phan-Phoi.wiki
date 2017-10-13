@@ -24,7 +24,7 @@
    * Sản phẩm: Xem, đặt hàng.
 ----------------------------------------------------------
 ### Báo cáo kinh doanh, phân bổ hàng hóa
-Xuất ra màn hình: doanh thu, tổng sản phẩm bán ra… 
+* Xuất ra màn hình: doanh thu, tổng sản phẩm bán ra… 
 ----------------------------------------------------------
 ### Quản lý thống kê
 * Quản lý biểu đồ tiêu thụ các mặt hàng
