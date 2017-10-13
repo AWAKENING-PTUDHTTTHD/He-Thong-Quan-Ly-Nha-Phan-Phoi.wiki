@@ -13,6 +13,7 @@
    * Nhân viên Kế toán thực hiện thống kê số liệu theo các mục trong yêu cầu nhận được: Đếm số lượng hàng hóa và Tính tổng giá trị hóa đơn.
    * Lưu kết quả thống kê.
    * Thông báo kết quả đến Ban quản lý / Giám đốc.
+
    4.2 Dòng thay thế:
    * Trường hợp ở bước 3, nếu một trong những mục thuộc yêu cầu nhân được không nằm trong các trường hợp sau, thì không thực hiện thống kê mà thông báo vấn đề đến Ban quản lý / Giám đốc:
        * ngày – ngày’
