@@ -6,6 +6,7 @@
 2. Mã số: UCNV-BC-1
 3. Tham chiếu [1]: Báo cáo hoạt động kinh doanh
 4. Mô tả: UC báo cáo hoạt động kinh doanh
+
    4.1 Dòng cơ bản:
 * BQL/Giám đốc yêu cầu xem báo cáo hoạt động kinh doanh
 * Nhân viên tiếp nhận yêu cầu
