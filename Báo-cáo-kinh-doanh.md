@@ -33,7 +33,7 @@
 2. Tham chiếu: [UCNV-PBHH-1], [HTHUCNV-PBHH-1]
 3. Mô tả:
 Báo cáo hoạt động kinh doanh của công ty mỗi ngày. Nhân viên tổng hợp số liệu từ hóa đơn, giấy tờ, file excel … và phân tích số liệu trên và viết thành báo cáo hoạt động để gửi lên ban giám đốc. Ban giám đốc sẽ dựa trên kết quả báo cáo để phân tích chiến lược kinh doanh cho công ty. Báo cáo bao gồm :
-  * Báo cáo hoạt động kinh doanh của nhà phân phối tháng/quý/năm
-  * Báo cáo hoạt động phân bổ hàng hóa theo tháng/quý/năm
+   * Báo cáo hoạt động kinh doanh của nhà phân phối tháng/quý/năm
+   * Báo cáo hoạt động phân bổ hàng hóa theo tháng/quý/năm
 
 
