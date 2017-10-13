@@ -104,6 +104,7 @@
    * QuanLyChiTietYeuCau(): Quản lý thông tin chi tiết về yêu cầu thống kê
 7. Quan hệ:
    * LoaiNhanVien: Có liên quan đến bảng LoaiNhanVien, một nhân viên thì thuộc một loại, nhưng một loại có thể có nhiều NV.
+
 *** LoaiNhanVien**
 1. Tên class: LoaiNhanVien
 2. Mã số: CLS_LNV
@@ -114,6 +115,7 @@
    * TenLoai: Tên loại NV, có thể chỉnh sửa được, thêm tên loại mới nếu công ty có nhu cầu phát triển thêm loại NV.
 6. Phương thức: Không có
 7. Quan hệ: Không có
+
 *** NhaPhanPhoi**
 1. Tên class: NhaPhanPhoi
 2. Mã số: CLS_NPP
@@ -135,6 +137,7 @@
    * XemHopDong(): Hợp đồng sẽ được hiển thị lên màn hình, NPP có thể xem được. 
 7. Quan hệ: 
    * VungMien: Có liên quan đến bảng VungMien, một nhà phân phối thì chỉ thuộc một vùng miền, nhưng vùng miền thì có thể có nhiều NPP.
+
 *** HopDong**
 1. Tên class: HopDong
 2. Mã số: CLS_HD
