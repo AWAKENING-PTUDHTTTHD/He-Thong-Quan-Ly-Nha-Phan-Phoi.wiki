@@ -24,6 +24,7 @@
 2. Mã số: UCCN-BC-1-2
 3. Tham chiếu: [UCNV-BC-1] [HTHUCNV-BC-1]
 4. Mô tả: UC bắt đầu khi Nhân viên có nhu cầu sửa báo cáo
+
    4.1 Dòng cơ bản
    * Nhân viên chọn chức năng sửa báo cáo.
    * Nhân viên nhập lại một hoặc các thông tin sau: số lượng hàng hóa của mỗi nhà phân phối, doanh thu của mỗi nhà phân phối, loại hàng hóa, chọn theo vùng miền của nhà phần phối.
@@ -38,6 +39,7 @@
 2. Mã số: UCCN-BC-1-3
 3. Tham chiếu: [UCNV-BC-1] [HTHUCNV-BC-1]
 4. Mô tả: UC bắt đầu khi Ban quản lý / giám đốc có nhu cầu muốn xem báo cáo.
+
    4.1 Dòng cơ bản
    * Nhân viên chọn chức năng gửi báo cáo.
    * Báo cáo được gửi qua ban quản lý / giám đốc.
@@ -51,6 +53,7 @@
 2. Mã số: UCCN-BC-1-4
 3. Tham chiếu: [UCNV-BC-1] [HTHUCNV-BC-1]
 4. Mô tả: UC bắt đầu khi Ban quản lý / giám đốc có nhu cầu muốn đọc báo cáo.
+
    4.1 Dòng cơ bản
    * Nhân viên chọn chức năng in báo cáo.
    * Báo cáo được in ra bằng giấy.
