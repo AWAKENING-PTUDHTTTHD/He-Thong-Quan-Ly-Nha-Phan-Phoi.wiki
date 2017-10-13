@@ -5,7 +5,7 @@
 * [Quản Lí Báo Cáo Phân Bổ](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Báo-cáo-phân-bổ)
 * [Quản Lí Báo Cáo Kinh Doanh](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Báo-cáo-kinh-doanh)
 * [Quản Lí Thống Kê](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Quản-lí-thống-kê)
-### PT NGHIỆP VỤ - PEER-REVIEW
+### PT NGHIỆP VỤ - PEER REVIEW
 ### PHÂN TÍCH HỆ THỐNG
 * [Brainstorming chức năng](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Brainstorming-chức-năng)
 * [Chức năng khả dụng](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Chức-năng-khả-dụng)
@@ -15,4 +15,4 @@
   * [Quản Lí Báo Cáo Phân Bổ](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Phân-tích-chức-năng-và-dữ-liệu-:-Quản-lí-báo-cáo-phân-bổ)
   * [Quản Lí Báo Cáo Kinh Doanh](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Phân-tích-chức-năng-và-dữ-liệu-:-Quản-lí-báo-cáo-kinh-doanh)
   * [Quản Lí Thống Kê](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Phân-tích-chức-năng-và-dữ-liệu-:-Quản-lí-thống-kê)
-### PT HỆ THỐNG - PEER-REVIEW
+### PT HỆ THỐNG - PEER REVIEW
