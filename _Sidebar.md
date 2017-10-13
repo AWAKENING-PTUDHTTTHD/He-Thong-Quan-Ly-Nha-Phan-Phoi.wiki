@@ -7,17 +7,7 @@
 * [Quản Lí Thống Kê](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Quản-lí-thống-kê)
 ### PHÂN TÍCH HỆ THỐNG
 * Quản Lí Nhà Phân Phối
-  * Phân tích chức năng
-  * Phân tích dữ liệu
 * Quản Lí Phân Bổ Hàng Hóa
-  * Phân tích chức năng
-  * Phân tích dữ liệu
 * Quản Lí Báo Cáo Phân Bổ
-  * Phân tích chức năng
-  * Phân tích dữ liệu
 * Quản Lí Báo Cáo Kinh Doanh
-  * Phân tích chức năng
-  * Phân tích dữ liệu
 * Quản Lí Thống Kê
-  * Phân tích chức năng
-  * Phân tích dữ liệu
