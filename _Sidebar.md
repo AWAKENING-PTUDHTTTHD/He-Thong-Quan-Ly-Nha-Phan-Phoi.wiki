@@ -6,6 +6,7 @@
 * [Quản Lí Báo Cáo Kinh Doanh](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Báo-cáo-kinh-doanh)
 * [Quản Lí Thống Kê](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Quản-lí-thống-kê)
 ### PT NGHIỆP VỤ - PEER REVIEW
+* Phân tích nghiệp vụ : Peer review
 ### PHÂN TÍCH HỆ THỐNG
 * [Brainstorming chức năng](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Brainstorming-chức-năng)
 * [Chức năng khả dụng](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Chức-năng-khả-dụng)
