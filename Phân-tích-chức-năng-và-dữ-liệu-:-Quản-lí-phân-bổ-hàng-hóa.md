@@ -101,6 +101,7 @@
    * Trường hợp, nếu nhân viên nhập sai có thể chọn chức năng sửa thông tin loại hàng hóa, nếu loại hàng hóa không còn được sử dụng nữa nhân viên có thể chọn tình trạng “Không hiển thị” loại hàng hóa đó.
 ## PHÂN TÍCH DỮ LIỆU
 ![class-quan-ly-phan-bo](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/blob/master/Phan-Tich/Hinh-Anh/Phan-Tich-He-Thong/Phan-Tich-Du-Lieu/class_phanbohanghoa.jpg?raw=true)
+### Mô tả chi tiết các lớp
 **HangHoa**
 
 1. Tên class: HangHoa
