@@ -17,10 +17,8 @@
 * Nhân viên công ty ghi nhận thông tin để thống kê báo cáo. 
 
 4.2. Dòng thay thế:
-3.1. Trường hợp ở bước 3, nếu nhân viên kiểm tra thấy thông tin đúng yêu cầu, sẽ tiến hành xem xét thông tin hàng hóa, tồn động, số lượng hàng hóa đề nghị. Nếu không đúng yêu cầu, sẽ báo lại với nhà phân phối.
-3.2. Nhà phân phối xác nhận, và kết thúc.
-4.1. Trường hợp ở bước 4, nếu nhân viên xem xét thấy hàng hóa không đủ số lượng, sẽ báo lại với nhà phân phối, nếu đủ sẽ tiến hành lên lịch phân bổ và vận chuyển.
-4.2. Nhà phân phối xác nhận, và kết thúc.
+* Trường hợp ở bước 3, nếu nhân viên kiểm tra thấy thông tin đúng yêu cầu, sẽ tiến hành xem xét thông tin hàng hóa, tồn động, số lượng hàng hóa đề nghị. Nếu không đúng yêu cầu, sẽ báo lại với nhà phân phối.Nhà phân phối xác nhận, và kết thúc.
+* Trường hợp ở bước 4, nếu nhân viên xem xét thấy hàng hóa không đủ số lượng, sẽ báo lại với nhà phân phối, nếu đủ sẽ tiến hành lên lịch phân bổ và vận chuyển. Nhà phân phối xác nhận, và kết thúc.
 ### HIỆN THỰC HÓA USE CASE NGHIỆP VỤ
 1. Use case: Phân bổ hàng hóa
 2. Mã số: [HTHUCNV-PBHH-1]
