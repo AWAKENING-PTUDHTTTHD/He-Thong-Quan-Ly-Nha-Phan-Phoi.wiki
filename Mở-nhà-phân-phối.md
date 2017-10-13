@@ -1,21 +1,21 @@
-## **USE CASE NGHIỆP VỤ**
+## USE CASE NGHIỆP VỤ
 ![UCNV](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/blob/master/Phan-Tich/Hinh-Anh/Phan-Tich-Nghiep-Vu/UCNV.jpg?raw=true)
-## **MÔ TẢ**
+## MÔ TẢ
 ### NGHIỆP VỤ MỞ NHÀ PHÂN PHỐI
 1. Tên Use Case: Kí hợp đồng
 2. Mã số: UCNV-MNPP-1
 3. Tham chiếu [1]: Kí hợp đồng
 4. Mô tả: UC bắt đầu có nhà phân phối ký hợp đồng.
 
-4.1. Dòng cơ bản:
-* Nhân viên và đối tác liên lạc đưa ra thời gian, địa điểm thảo luận tìm cơ hội hợp tác.
-* Sau khi đối tác đồng ý, nhân viên lập hợp đồng làm nhà phân phối của công ty.
-* Nhà phân phối cung cấp thông tin.
-* Nhân viên ghi nhận thông tin nhà phân phối.
-* Hai bên ký hợp đồng.
+   4.1 Dòng cơ bản:
+   * Nhân viên và đối tác liên lạc đưa ra thời gian, địa điểm thảo luận tìm cơ hội hợp tác.
+   * Sau khi đối tác đồng ý, nhân viên lập hợp đồng làm nhà phân phối của công ty.
+   * Nhà phân phối cung cấp thông tin.
+   * Nhân viên ghi nhận thông tin nhà phân phối.
+   * Hai bên ký hợp đồng.
 
-4.2. Dòng thay thế: 
-* Trường hợp bước 2, đối tác hoặc công ty không đồng ý hợp tác thì không ký hợp đồng.
+   4.2 Dòng thay thế: 
+   * Trường hợp bước 2, đối tác hoặc công ty không đồng ý hợp tác thì không ký hợp đồng.
 ### HIỆN THỰC HÓA USE CASE NGHIỆP VỤ
 1. Use case: Kí hợp đồng
 2. Mã số: [HTHUCNV-MNPP-1]
