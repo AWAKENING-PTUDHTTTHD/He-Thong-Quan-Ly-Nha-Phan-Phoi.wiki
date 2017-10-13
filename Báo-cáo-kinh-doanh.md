@@ -27,7 +27,7 @@
 1. Use case: Báo cáo hoạt động kinh doanh
 2. Mã số: [HTHUCNV-BC-1]
 3. Tham chiếu: [UCNV-BC-1]
-4. Mô tả: ![bao-cao-phan-bo](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/blob/master/Phan-Tich/Hinh-Anh/Phan-Tich-Nghiep-Vu/bao-cao-kinh-doanh.jpg?raw=true)
+4. Mô tả: ![bao-cao-kinh-doanh](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/blob/master/Phan-Tich/Hinh-Anh/Phan-Tich-Nghiep-Vu/bao-cao-kinh-doanh.jpg?raw=true)
 ### ĐẶC TẢ YÊU CẦU
 1. Mã số: R3
 2. Tham chiếu: [UCNV-PBHH-1], [HTHUCNV-PBHH-1]
