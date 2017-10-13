@@ -12,6 +12,7 @@
 * Nhà phân phối cung cấp thông tin.
 * Nhân viên ghi nhận thông tin nhà phân phối.
 * Hai bên ký hợp đồng.
+
 4.2. Dòng thay thế: 
 * Trường hợp bước 2, đối tác hoặc công ty không đồng ý hợp tác thì không ký hợp đồng.
 ### HIỆN THỰC HÓA USE CASE NGHIỆP VỤ
