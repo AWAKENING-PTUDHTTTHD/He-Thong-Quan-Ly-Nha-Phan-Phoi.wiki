@@ -22,6 +22,7 @@
 2. Mã số: UCCN-PBHH-2
 3. Tham chiếu: [UCNV-PBHH-1] [HTHUCNV-PBHH-1]
 4. Mô tả: UC bắt đầu khi nhân viên tiến hành phân bổ hàng hóa.
+
    4.1 Dòng cơ bản
    * Nhân viên chọn chức năng nhập hóa đơn.
    * Thông tin hóa đơn bao gồm: MaHD, TenHD, MaNPP.
@@ -34,6 +35,7 @@
 2. Mã số: UCCN-PBHH-3
 3. Tham chiếu: [UCNV-PBHH-1] [HTHUCNV-PBHH-1]
 4. Mô tả: UC bắt đầu khi nhân viên tiến hành phân bổ hàng hóa.
+
    4.1 Dòng cơ bản
    * Nhân viên chọn chức năng nhập chi tiết hóa đơn.
    * Thông tin chi tiết hóa đơn bao gồm: MaHD, MaHH, TenHH, LoaiHH, DonGia, SoLuongDeNghi, SoLuongThucTe, NgayPB.
@@ -46,6 +48,7 @@
 2. Mã số: UCCN-PBHH-4
 3. Tham chiếu: [UCNV-PBHH-1] [HTHUCNV-PBHH-1]
 4. Mô tả: UC bắt đầu khi các nhà phân phối có nhu cầu phân bổ hàng hóa.
+
    4.1 Dòng cơ bản
    * Nhân viên chọn chức năng nhập lịch phân bổ (lên lịch phân bổ).
    * Thông tin lịch phân bổ bao gồm: MaDDH, NgayPB, MoTa, TinhTrang.
@@ -60,6 +63,7 @@
 2. Mã số: UCCN-PBHH-5
 3. Tham chiếu: [UCNV-PBHH-1] [HTHUCNV-PBHH-1]
 4. Mô tả: UC bắt đầu khi nhân viên đã thực hiện xong quá trình phân bổ hàng hóa cho nhà phân phối.
+
    4.1 Dòng cơ bản
    * Nhân viên tiến hành chức năng nhập thông tin về thanh toán.
    * Thông tin bao gồm: MaHD, SoTaiKhoan, NgayThanhToan, NgayGioiHanTT, TinhTrang, GhiChu.
@@ -73,6 +77,7 @@
 2. Mã số: UCCN-PBHH-6
 3. Tham chiếu: [UCNV-PBHH-1] [HTHUCNV-PBHH-1]
 4. Mô tả: UC bắt đầu khi nhân viên tiến hành nhập thông tin hàng hóa.
+
    4.1 Dòng cơ bản
    * Nhân viên chọn chức năng nhập hàng hóa.
    * Thông tin hàng hóa bao gồm: MaHH, TenHH, LoaiHH, SoLuong, DonGia, NgayNhap, MoTa, TinhTrang.
@@ -86,6 +91,7 @@
 2. Mã số: UCCN-PBHH-7
 3. Tham chiếu: [UCNV-PBHH-1] [HTHUCNV-PBHH-1]
 4. Mô tả: UC bắt đầu khi nhân viên tiến hành nhập thông tin loại hàng hóa.
+
    4.1 Dòng cơ bản
    * Nhân viên chọn chức năng nhập loại hàng hóa.
    * Thông tin loại hàng hóa bao gồm: MaLoai, TenLoai, NgayNhap, MoTa, TinhTrang.
