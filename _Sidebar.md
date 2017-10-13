@@ -7,7 +7,7 @@
 * [Quản Lí Thống Kê](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Quản-lí-thống-kê)
 ### PHÂN TÍCH HỆ THỐNG
 * Brainstorming chức năng
-* Chức năng được 
+* Chức năng khả dụng
 * Tổng hợp phân tích chức năng & dữ liệu
   * [Quản Lí Nhà Phân Phối](https://github.com/AWAKENING-PTUDHTTTHD/He-Thong-Quan-Ly-Nha-Phan-Phoi/wiki/Phân-tích-chức-năng-và-dữ-liệu-:-Quản-lí-nhà-phân-phối)
   * Quản Lí Phân Bổ Hàng Hóa
