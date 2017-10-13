@@ -9,13 +9,13 @@
 3. Tham chiếu: [UCNV-PBHH-1] [HTHUCNV-PBHH-1]
 4. Mô tả: UC bắt đầu khi nhà phân phối có nhu cầu nhập hàng.
 
-  4.1 Dòng cơ bản
-  * Nhân viên chọn chức năng nhập đơn đặt hàng.
-  * Thông tin đơn đặt hàng bao gồm: MaDDH, MaNPP, SoLuongDeNghi, NgayPB, TinhTrang.
-  * Nhân viên lưu đơn đặt hàng.
-  * Nhân viên gửi xuống cho NV quản lý chức vụ phân bổ và giao hàng tiến hành xử lý.
+   4.1 Dòng cơ bản
+   * Nhân viên chọn chức năng nhập đơn đặt hàng.
+   * Thông tin đơn đặt hàng bao gồm: MaDDH, MaNPP, SoLuongDeNghi, NgayPB, TinhTrang.
+   * Nhân viên lưu đơn đặt hàng.
+   * Nhân viên gửi xuống cho NV quản lý chức vụ phân bổ và giao hàng tiến hành xử lý.
 
-  4.2 Dòng thay thế
+   4.2 Dòng thay thế
 
 **Quản lý hóa đơn**
 1. Tên Use Case: Quản lý hóa đơn
