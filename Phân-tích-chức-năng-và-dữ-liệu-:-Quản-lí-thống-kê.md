@@ -152,91 +152,46 @@ Xem yêu cầu thống kê
        * năm – năm’
        * tháng
        * quý
+6. Phương thức: Không có
+7. Quan hệ:
+   * LichSuThongKe: LichSuThongKe có quan hệ với DanhMucThongKe. Một thống kê được thực hiện sẽ bao gồm một hay nhiều loại hình thực hiện thống kê. Một danh mục thống kê được thực hiện sẽ thuộc về một và chỉ một thống kê được thực hiện.
+   * ChiTietThongKe: DanhMucThongKe có quan hệ với ChiTietThongKe. Một danh mục thống kê cần thực hiện sẽ bao gồm hai hay nhiều chi tiết thống kê. Một chi tiết thống kê thuộc về một và chỉ một danh mục thống kê.
 
+**ChiTietThongKe**
 
-Phương thức
-Tên phương thức
-Mô tả
-Không có
+1. Tên class: ChiTietThongKe
+2. Mã số: CLS_CTTK
+3. Tham chiếu: [UCCN-TK-2]
+4. Mô tả: Lưu trữ yêu cầu thống kê theo nhu cầu Ban quản lý / Giám đốc
+5. Thuộc tính:
+   * MaThongKe: Cho biết danh mục thống kê này thuộc về thống kê cần thực hiện nào.
+   * STT: Cho biết thứ tự của danh mục thống kê trong thống kê cần thực hiện.
+   * ThoiGian: Cho biết khoảng thời gian cần tính toán xử lý số liệu.
+   * LoaiHangHoa: Cho biết mặt hàng cần thực hiện thống kê số liệu.
+   * TongSoLuong: Tổng số lượng hàng hóa bán được.
+   * tongTien: Tổng số tiền tương ứng kiếm được.
+6. Phương thức: Không có
+7. Quan hệ:
+   * DanhMucThongKe: DanhMucThongKe có quan hệ với ChiTietThongKe. Một danh mục thống kê cần thực hiện sẽ bao gồm hai hay nhiều chi tiết thống kê. Một chi tiết thống kê thuộc về một và chỉ một danh mục thống kê.
+   * LoaiHangHoa: LoaiHangHoa có quan hệ với ChiTietThongKe. Một chi tiết thì có nhiều loại và ngược lại.
 
+**LoaiThongKe**
 
-Quan hệ
-Tên lớp
-Mô tả
-LichSuThongKe
-LichSuThongKe có quan hệ với DanhMucThongKe. Một thống kê được thực hiện sẽ bao gồm một hay nhiều loại hình thực hiện thống kê. Một danh mục thống kê được thực hiện sẽ thuộc về một và chỉ một thống kê được thực hiện.
-ChiTietThongKe
-DanhMucThongKe có quan hệ với ChiTietThongKe. Một danh mục thống kê cần thực hiện sẽ bao gồm hai hay nhiều chi tiết thống kê. Một chi tiết thống kê thuộc về một và chỉ một danh mục thống kê.
-
-ChiTietThongKe
-Tên class
-ChiTietThongKe
-Mã số: CLS_CTTK
-Tham chiếu: [UCCN-TK-2]
-Mô tả
-Lưu trữ yêu cầu thống kê theo nhu cầu Ban quản lý / Giám đốc
-Thuộc tính
-Tên thuộc tính
-Mô tả
-MaThongKe
-Cho biết danh mục thống kê này thuộc về thống kê cần thực hiện nào.
-STT
-Cho biết thứ tự của danh mục thống kê trong thống kê cần thực hiện.
-ThoiGian
-Cho biết khoảng thời gian cần tính toán xử lý số liệu.
-LoaiHangHoa
-Cho biết mặt hàng cần thực hiện thống kê số liệu.
-TongSoLuong
-Tổng số lượng hàng hóa bán được.
-tongTien
-Tổng số tiền tương ứng kiếm được.
-Phương thức
-Tên phương thức
-Mô tả
-Không có
-
-
-Quan hệ
-Tên lớp
-Mô tả
-DanhMucThongKe
-DanhMucThongKe có quan hệ với ChiTietThongKe. Một danh mục thống kê cần thực hiện sẽ bao gồm hai hay nhiều chi tiết thống kê. Một chi tiết thống kê thuộc về một và chỉ một danh mục thống kê.
-LoaiHangHoa
-LoaiHangHoa có quan hệ với ChiTietThongKe. Một chi tiết thì có nhiều loại và ngược lại.
-
-LoaiThongKe
-Tên class
-LoaiThongKe
-Mã số: CLS_LTK
-Tham chiếu: [UCCN-TK-4]
-Mô tả
-Lưu trữ thông tin loại thống kê
-Thuộc tính
-Tên thuộc tính
-Mô tả
-MaLoai
-Mã duy nhất của mỗi loại thống kê, không thể thay đổi được.
-TenLoai
-Tên loại, có thể thay đổi được, bao gồm:
-ngày – ngày’
-tuần – tuần’
-tháng – tháng’
-tháng/năm – tháng/năm’
-quý – quý’
-quý/năm – quý/năm’
-năm – năm’
-tháng
-quý
-
-
-Phương thức
-Tên phương thức
-Mô tả
-Không có
-
-
-
-Quan hệ
-Tên lớp
-Mô tả
-Không có
+1. Tên class: LoaiThongKe
+2. Mã số: CLS_LTK
+3. Tham chiếu: [UCCN-TK-4]
+4. Mô tả: Lưu trữ thông tin loại thống kê
+5. Thuộc tính:
+   * MaLoai: Mã duy nhất của mỗi loại thống kê, không thể thay đổi được.
+   * TenLoai: Tên loại, có thể thay đổi được, bao gồm:
+       * ngày – ngày’
+       * tuần – tuần’
+       * tháng – tháng’
+       * tháng/năm – tháng/năm’
+       * quý – quý’
+       * quý/năm – quý/năm’
+       * năm – năm’
+       * tháng
+       * quý
+6. Phương thức: Không có
+7. Quan hệ: Không có
