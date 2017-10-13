@@ -103,7 +103,7 @@
    * QuanLyYeuCauThongKe(): Quản lý thông tin yêu cầu thống kê
    * QuanLyChiTietYeuCau(): Quản lý thông tin chi tiết về yêu cầu thống kê
 7. Quan hệ:
-LoaiNhanVien: Có liên quan đến bảng LoaiNhanVien, một nhân viên thì thuộc một loại, nhưng một loại có thể có nhiều NV.
+   * LoaiNhanVien: Có liên quan đến bảng LoaiNhanVien, một nhân viên thì thuộc một loại, nhưng một loại có thể có nhiều NV.
 *** LoaiNhanVien**
 1. Tên class: LoaiNhanVien
 2. Mã số: CLS_LNV
