@@ -12,6 +12,7 @@
 * Công ty:
    * Sản phẩm: Xem/thêm/xóa/sửa.
    * Quản lý đơn ĐH. (hàng hiện có, hàng tồn, hàng hỏng)  //quản lý đơn đặt hàng của NPP đặt.
+
 `hàng hiện có là xem trên SP`
 
 `hàng tồn do nhân viên kiểm tra (có thể là chức năng)`
